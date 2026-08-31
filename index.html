@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Invexus</title>
+
+  <!--Tipografías-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+ <link rel="icon" type="image/png" href="imagenes/logo2.png">
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="stylesheet" href="inicio.css">
+</head>
+
+<body>
+
+  <!--ENCABEZADO -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a href="#" class="logo">
+  <img src="imagenes/logo2.png" alt="Invexus — Soluciones Financieras">
+</a>
+
+      <nav class="nav-desktop" id="navDesktop" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#como-podemos-ayudarte">¿Cómo podemos ayudarte?</a>
+        <a href="#Quienes-somos">¿Quiénes somos?</a>
+        <a href="#contacto">contacto</a>
+      </nav>
+
+      <!-- Botón hamburguesa (solo visible en móvil) -->
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navDesktop">
+        <span class="nav-toggle-icon">☰</span>
+        <!-- Reemplaza el ícono de arriba (☰) por tu SVG/imagen preferido -->
+      </button>
+
+    </div>
+  </header>
+
+
+  <!-- INICIO / HERO -->
+  <main>
+    <section class="hero">
+
+      <!-- Fondo cuadriculado y decorativo -->
+      <div class="hero-bg">
+        <div class="hero-blob hero-blob-1"></div>
+        <div class="hero-blob hero-blob-2"></div>
+        <div class="hero-grid-lines"></div>
+      </div>
+
+      <div class="container hero-inner">
+
+        <!-- COLUMNA IZQUIERDA -->
+        <div class="hero-content">
+
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            Asesoría financiera en Costa Rica
+          </div>
+
+          <h1 class="hero-title">
+            Recupera el control<br>
+            de tus <em>finanzas sin estrés</em><br>
+
+          </h1>
+
+          <p class="hero-subtitle">
+            Le acompañamos en el proceso de reorganizar sus obligaciones financieras, buscando alternativas que se adapten a sus necesidades y
+             le permitan alcanzar una mayor tranquilidad económica.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contacto" class="btn btn-primary btn-lg">
+              Agenda tu consulta 
+            </a>
+
+            <a href="#como-podemos-ayudarte" class="btn btn-ghost btn-lg">
+              Ver cómo funciona
+            </a>
+          </div>
+
+          <div class="hero-social-proof">
+            <div class="avatar-stack">
+              <div class="avatar">CR</div>
+              <div class="avatar">PN</div>
+              <div class="avatar"></div>
+              <div class="avatar"></div>
+            </div>
+
+          
+          </div>
+
+        </div>
+
+
+        <!-- COLUMNA DERECHA -->
+        <div class="hero-visual">
+
+          <div class="hero-card-mockup">
+
+            <!-- Tarjeta negra posterior -->
+            <div class="mockup-card mockup-card-back">
+              <div class="mockup-logo-placeholder">Invexus</div>
+              <div class="mockup-shine"></div>
+            </div>
+
+            <!-- Tarjeta blanca frontal -->
+            <div class="mockup-card mockup-card-front">
+
+              <div class="mockup-top-row">
+                <span class="mockup-label">Plan activo</span>
+                <span class="mockup-badge-green">En progreso</span>
+              </div>
+
+              <div class="mockup-amount">₡ 500,000 credito</div>
+              <div class="mockup-subtitle">Meta en 6 meses</div>
+
+              <div class="mockup-bar-wrap">
+                <div class="mockup-bar">
+                  <div class="mockup-bar-fill"></div>
+                </div>
+                <span class="mockup-percent">62% logrado</span>
+              </div>
+
+              <div class="mockup-steps">
+                <div class="mockup-step done">✓ Evaluación</div>
+                <div class="mockup-step done">✓ Plan personalizado</div>
+                <div class="mockup-step active">→ Negociación activa</div>
+                <div class="mockup-step">○ Libertad financiera</div>
+              </div>
+
+            </div>
+          </div>
+
+
+          <!-- Indicador superior -->
+          <div class="float-badge float-badge-1">
+            <span class="float-icon"></span>
+             <img src="imagenes/candado.png" alt="Teléfono">
+            <span>100% confidencial</span>
+          </div>
+
+          <!-- Indicador inferior -->
+          <div class="float-badge float-badge-2">
+            <span class="float-icon"></span>
+             <img src="imagenes/telefono.png" alt="Teléfono">
+            <span>consulte ya</span>
+          </div>
+
+        </div>
+      </div>
+
+
+      <!-- Indicador inferior de scroll -->
+      <div class="scroll-indicator">
+        <span>Descubre más</span>
+        <div class="scroll-arrow"></div>
+      </div>
+
+    </section>
+<!--CÓMO PODEMOS AYUDARTE-->
+<section class="help-section" id="como-podemos-ayudarte">
+
+  <div class="container">
+
+    <div class="help-header">
+      <span class="section-eyebrow">
+        Nuestro acompañamiento
+      </span>
+
+      <h2 class="help-title">
+        ¿Cómo podemos <em>ayudarte?</em>
+      </h2>
+
+      <p class="help-intro">
+        Analizamos tu situación financiera, diseñamos una estrategia
+        y te acompañamos durante todo el proceso para acercarte a
+        las alternativas que mejor se adapten a tus necesidades.
+      </p>
+    </div>
+
+
+    <div class="help-grid">
+
+      <!-- PASO 1 -->
+      <article class="help-card">
+        <div class="help-icon">
+          <img src="imagenes/numero-1.png" alt="Teléfono">
+        </div>
+
+        <h3>Evaluamos tu situación</h3>
+
+        <p>
+          Realizamos una evaluación de tu situación y perfil financiero
+          actual para comprender tus necesidades, objetivos y posibilidades.
+        </p>
+      </article>
+
+
+      <!-- PASO 2 -->
+      <article class="help-card">
+        <div class="help-number"></div>
+
+        <div class="help-icon">
+          <img src="imagenes/numero-2.png" alt="Teléfono">
+        </div>
+
+        <h3>Analizamos tu información</h3>
+
+        <p>
+          Solicitamos la información y documentación necesaria para realizar
+          un análisis integral de tu situación financiera.
+        </p>
+      </article>
+
+
+      <!-- PASO 3 -->
+      <article class="help-card">
+        <div class="help-number"></div>
+
+        <div class="help-icon">
+          <img src="imagenes/numero-3.png" alt="Teléfono">
+        </div>
+
+        <h3>Preparamos tu perfil</h3>
+
+        <p>
+          Preparamos tu perfil para que puedas acercarte a una entidad
+          financiera y presentar tu solicitud de crédito en las mejores
+          condiciones posibles.
+        </p>
+      </article>
+
+
+      <!-- PASO 4 -->
+      <article class="help-card">
+        <div class="help-number"></div>
+        <div class="help-icon">
+          <img src="imagenes/numero-4.png" alt="Teléfono">
+        </div>
+
+        <h3>Te acompañamos</h3>
+
+        <p>
+          Te asesoramos durante todo el proceso y te apoyamos con la gestión
+          de trámites, documentación y requisitos necesarios hasta alcanzar
+          el resultado esperado.
+        </p>
+      </article>
+
+    </div>
+
+
+    <!-- CTA DE LA SECCIÓN -->
+    <div class="help-cta">
+
+      <div>
+        <span class="help-cta-label">¿Listo para dar el siguiente paso?</span>
+
+        <h3>
+          Conversemos sobre tu situación financiera.
+        </h3>
+      </div>
+
+      <a href="#contacto" class="btn btn-primary btn-lg">
+        Agenda tu consulta 
+      </a>
+
+    </div>
+
+  </div>
+</section>
+  </main>
+
+ <!--Quienes somos-->
+<section class="about-section" id="Quienes-somos">
+  <div class="about-container">
+
+    <!-- Encabezado -->
+    <div class="about-header">
+      <span class="about-label">NUESTRA ESENCIA</span>
+      <h2 class="about-title">¿Quiénes <em>somos?</em></h2>
+      <p class="about-subtitle">
+        Somos consultores financieros y asesores inmobiliarios comprometidos con
+        brindar a nuestros clientes un acompañamiento profesional y personalizado.
+      </p>
+    </div>
+
+    <!-- Contenido principal: texto + zona visual -->
+    <div class="about-content">
+
+      <div class="about-text">
+        <p>
+          Nuestra empresa acompaña a nuestros clientes en el camino hacia un
+          futuro financiero sólido, con el objetivo de ofrecer un servicio
+          cercano y confiable, brindándoles la asesoría y las soluciones de
+          inversión que mejor se adapten a sus objetivos, para alcanzar una
+          estabilidad financiera real y sostenible.
+        </p>
+        <p>
+          Trabajamos para ofrecerle las mejores alternativas financieras,
+          buscando que pueda cumplir sus objetivos de una manera sencilla,
+          eficiente y con las condiciones más favorables que su situación
+          financiera permita.
+        </p>
+      </div>
+
+      <!-- Zona visual para foto / decoración -->
+      <div class="about-visual about-visual--bg">
+        <div class="about-visual-inner">
+          <img src="imagenes/logo2.png" alt="Equipo Invexus">
+        </div>
+      </div>
+
+    </div>
+
+
+    <!-- Puntos clave -->
+    <div class="about-points">
+
+      <div class="about-point">
+        <span class="about-point-icon">◆</span>
+        <div>
+          <h3>Análisis integral</h3>
+          <p>
+         Tomando en cuenta aspectos como su historial crediticio, capacidad
+          de pago y las garantías disponibles, con el objetivo de conocer
+           su posición financiera actual y determinar las alternativas más
+            convenientes para usted.
+          </p>
+        </div>
+      </div>
+
+      <div class="about-point">
+        <span class="about-point-icon">✓</span>
+        <div>
+          <h3>Acompañamiento en trámites</h3>
+          <p>
+            Además de asesorarle en el ámbito financiero, le apoyamos con la
+            gestión de trámites, documentación y requisitos necesarios para
+            facilitar el proceso y acercarle al cumplimiento de sus metas.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Aviso: no somos un banco -->
+    <div class="about-callout">
+      <span class="about-callout-icon" aria-hidden="true">!</span>
+      <div class="about-callout-text">
+        <h3>¡No somos un banco!</h3>
+        <ul>
+          <li>Somos asesores financieros y bancarios, especializados en orientarle para encontrar las mejores alternativas según su perfil y necesidades.</li>
+          <li>Somos sus asesores personales, comprometidos con acompañarle y guiarle durante el proceso para ayudarle a alcanzar sus metas financieras.</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- SECCIÓN: SERVICIOS -->
+<section id="servicios" class="servicios">
+  <div class="servicios__contenedor">
+
+    <!-- ENCABEZADO (independiente de las tarjetas) -->
+    <div class="servicios__encabezado">
+      <span class="servicios__eyebrow">NUESTROS SERVICIOS</span>
+      <h2 class="servicios__titulo">Servicios</h2>
+      <p class="servicios__subtitulo">
+        Estudiamos sus necesidades y seleccionamos las mejores alternativas
+        financieras para contribuir a proteger y fortalecer su futuro
+        <em>financiero</em>.
+      </p>
+    </div>
+
+    <!-- TARJETAS -->
+<!-- TARJETAS -->
+    <div class="servicios__grid">
+
+      <a href="servicios.html#servicio-vivienda" class="servicio-card servicio-card--alta" data-num="01">
+        <span class="servicio-card__icono" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 11.5 12 4l8 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M6 10v9a1 1 0 001 1h10a1 1 0 001-1v-9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M10 20v-5h4v5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <h3 class="servicio-card__titulo">Financiamiento de vivienda</h3>
+        <p class="servicio-card__texto">
+          Le asesoramos para conseguir la mejor alternativa de crédito
+          hipotecario para adquirir o mejorar su vivienda.
+        </p>
+        <span class="servicio-card__enlace">Conocer más <span aria-hidden="true">→</span></span>
+      </a>
+
+      <div class="servicios__grid-medios">
+
+        <a href="servicios.html#servicio-vehiculos" class="servicio-card servicio-card--baja" data-num="02">
+          <span class="servicio-card__icono" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 16V11l2-4h12l2 4v5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+              <path d="M4 16h16v2a1 1 0 01-1 1h-1a1 1 0 01-1-1v-1H7v1a1 1 0 01-1 1H5a1 1 0 01-1-1v-2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+              <circle cx="8" cy="16" r="1.2" fill="currentColor"/>
+              <circle cx="16" cy="16" r="1.2" fill="currentColor"/>
+            </svg>
+          </span>
+          <h3 class="servicio-card__titulo">Crédito vehicular</h3>
+          <p class="servicio-card__texto">
+            Financiamiento para la adquisición de su vehículo, con
+            acompañamiento durante todo el proceso de solicitud.
+          </p>
+          <span class="servicio-card__enlace">Conocer más <span aria-hidden="true">→</span></span>
+        </a>
+
+        <a href="servicios.html#servicio-credito-personal" class="servicio-card servicio-card--baja" data-num="03">
+          <span class="servicio-card__icono" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="8" r="3.4" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M5 20c1.2-3.6 4-5.4 7-5.4s5.8 1.8 7 5.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <h3 class="servicio-card__titulo">Crédito personal</h3>
+          <p class="servicio-card__texto">
+            Le ayudamos a encontrar la opción de crédito personal con las
+            condiciones que mejor se adaptan a su capacidad de pago.
+          </p>
+          <span class="servicio-card__enlace">Conocer más <span aria-hidden="true">→</span></span>
+        </a>
+
+      </div>
+
+      <a href="servicios.html#servicio-pymes" class="servicio-card servicio-card--alta" data-num="04">
+        <span class="servicio-card__icono" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 21h18M5 21V9l7-4 7 4v12M9 21v-6h6v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <h3 class="servicio-card__titulo">Pymes</h3>
+        <p class="servicio-card__texto">
+          Soluciones de financiamiento pensadas para impulsar el crecimiento
+          y la estabilidad de su pequeña o mediana empresa.
+        </p>
+        <span class="servicio-card__enlace">Conocer más <span aria-hidden="true">→</span></span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+
+
+  <!--  FOOTER -->
+<footer class="site-footer" id="contacto">
+
+  <div class="container">
+
+    <div class="footer-main">
+
+      <!-- MARCA -->
+      <div class="footer-brand">
+
+        <a href="#" class="logo footer-logo">
+          <span class="logo-text">
+            Inv<span class="logo-accent">ex</span>us
+          </span>
+
+          <span class="logo-sub">
+            Soluciones Financieras
+          </span>
+        </a>
+
+        <p>
+          Te acompañamos a ordenar tus finanzas, encontrar alternativas
+          y avanzar hacia tus objetivos con mayor tranquilidad.
+        </p>
+
+      </div>
+
+
+      <!-- NAVEGACIÓN -->
+      <div class="footer-column">
+
+        <h4>Explora</h4>
+
+        <a href="#servicios">Servicios</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#testimonios">Testimonios</a>
+
+      </div>
+
+
+      <!-- CONTACTO -->
+      <div class="footer-column">
+
+        <h4>Contacto</h4>
+
+        <a href="mailto:hola@invexus.com">
+          hola@invexus.com
+        </a>
+
+        <a href="tel:+50600000000">
+          +506 0000-0000
+        </a>
+
+        <span>
+          Costa Rica
+        </span>
+
+      </div>
+
+
+      <!-- CTA -->
+      <div class="footer-column footer-action">
+
+        <h4>¿Hablamos?</h4>
+
+        <p>
+          Agenda una consulta y cuéntanos cómo podemos ayudarte.
+        </p>
+
+        <a href="#contacto" class="btn btn-primary">
+          Agenda tu consulta
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+      <span>
+        © 2026 Invexus. Todos los derechos reservados.
+      </span>
+
+      <div class="footer-legal">
+        <a href="#">Política de privacidad</a>
+        <a href="#">Términos y condiciones</a>
+      </div>
+
+    </div>
+
+  </div>
+
+</footer>
+
+  <script>
+    // Menú hamburguesa: abre/cierra la navegación en móvil
+    const navToggle = document.getElementById('navToggle');
+    const navDesktop = document.getElementById('navDesktop');
+
+    navToggle.addEventListener('click', () => {
+      const isOpen = navDesktop.classList.toggle('is-open');
+      navToggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Cierra el menú al elegir una opción
+    navDesktop.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navDesktop.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+
+</body>
+</html>

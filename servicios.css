@@ -1,0 +1,741 @@
+/* CSS EXCLUSIVO DE LA PÁGINA DETALLE DE SERVICIOS */
+
+.pagina-servicios-detalle {
+margin: 0;
+padding: 0;
+font-family: 'Manrope', sans-serif;
+}
+/* HEADER / NAVBAR  */
+
+.site-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 20;
+  background-color: #0D0D0D;
+  border-bottom: 1px solid var(--gray-800, #333333);
+  display: flex;
+}
+
+/* CONTENEDOR (igual que inicio.css, necesario para que header y footer respeten los mismos márgenes) */
+.container {
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  height: 68px;
+  width: 100%;
+}
+
+/* Logo */
+.logo {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  text-decoration: none;
+  padding: 6px 0;
+  z-index: 1;
+}
+
+.logo img {
+  display: block;
+  width: 150px;
+  height: auto;
+  max-height: 55px;
+  object-fit: contain;
+}
+
+/* Navegación Desktop */
+.nav-desktop {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+/* Enlaces base */
+.nav-desktop a {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #fafafa48; /* Texto blanco en estado normal */
+  padding: 0.5rem 1rem;
+  border-radius: 8px; /* Formato redondeado/píldora */
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.15s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+/* Animación y Hovers */
+.nav-desktop a:hover,
+.nav-desktop a.active {
+  background-color: #FAFAFA;
+  color: #0D0D0D;
+}
+
+/* Efecto al presionar */
+.nav-desktop a:active {
+  transform: scale(0.96);
+}
+
+.header-cta {
+  margin-left: 0.5rem;
+}
+
+/* Botón hamburguesa */
+.nav-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #FAFAFA;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease;
+}
+
+.nav-toggle:hover {
+  background-color: rgba(250, 250, 250, 0.1);
+}
+
+.nav-toggle__icono {
+  width: 24px;
+  height: 24px;
+}
+
+/* Panel de navegación móvil  */
+.nav-mobile {
+  display: none;
+  flex-direction: column;
+  background-color: #0D0D0D;
+  border-bottom: 1px solid var(--gray-800, #333333);
+}
+
+.nav-mobile.is-open {
+  display: flex;
+}
+
+.nav-mobile a {
+  padding: 14px 24px;
+  color: #FAFAFA;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.nav-mobile a:hover,
+.nav-mobile a.active {
+  background-color: rgba(250, 250, 250, 0.08);
+}
+
+/* PÁGINA: DETALLE DE SERVICIOS */
+
+.pagina-servicios-detalle .detalle {
+--detalle-bg: #ffffff;
+--detalle-texto: #14161a;
+--detalle-texto-suave: #5b6169;
+--detalle-acento: #86b64c;
+--detalle-tarjeta-bg: #f6f7f5;
+--detalle-borde: #e6e8e3;
+--detalle-panel-bg: #eef2e6;
+
+box-sizing: border-box;
+background: var(--detalle-bg);
+color: var(--detalle-texto);
+padding: 120px 24px;
+scroll-margin-top: 90px;
+}
+
+.pagina-servicios-detalle .detalle *,
+.pagina-servicios-detalle .detalle *::before,
+.pagina-servicios-detalle .detalle *::after {
+box-sizing: border-box;
+}
+
+/* CONTENEDOR */
+
+.pagina-servicios-detalle .detalle__contenedor {
+max-width: 1100px;
+margin: 0 auto;
+}
+
+/* ENCABEZADO */
+
+.pagina-servicios-detalle .detalle__encabezado {
+max-width: 760px;
+margin: 0 auto 70px;
+text-align: center;
+}
+
+.pagina-servicios-detalle .detalle__eyebrow {
+display: inline-block;
+font-family: 'Manrope', sans-serif;
+font-size: 13px;
+font-weight: 600;
+letter-spacing: 0.12em;
+text-transform: uppercase;
+color: var(--detalle-acento);
+margin-bottom: 14px;
+}
+
+.pagina-servicios-detalle .detalle__titulo {
+font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+font-size: clamp(28px, 3.6vw, 40px);
+font-weight: 500;
+line-height: 1.2;
+margin: 0 0 16px;
+color: var(--detalle-texto);
+}
+
+.pagina-servicios-detalle .detalle__titulo em {
+font-style: italic;
+color: var(--detalle-acento);
+}
+
+.pagina-servicios-detalle .detalle__subtitulo {
+font-family: 'Manrope', sans-serif;
+font-size: 16px;
+line-height: 1.6;
+color: var(--detalle-texto-suave);
+margin: 0;
+}
+
+.pagina-servicios-detalle .detalle__subtitulo-bloque {
+text-align: center;
+font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+font-size: 22px;
+font-weight: 600;
+margin: 0 0 32px;
+color: var(--detalle-texto);
+}
+
+/* GRID DE OPCIONES */
+
+.pagina-servicios-detalle .detalle__opciones {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 32px 28px;
+margin-bottom: 56px;
+}
+
+.pagina-servicios-detalle .detalle__opciones--pymes {
+align-items: start;
+}
+
+/* ITEM DE OPCIÓN */
+
+.pagina-servicios-detalle .opcion-item {
+text-align: center;
+padding: 20px 14px;
+font-family: 'Manrope', sans-serif;
+}
+
+.pagina-servicios-detalle .opcion-item__icono {
+width: 52px;
+height: 52px;
+margin: 0 auto 14px;
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 50%;
+background-color: rgba(134, 182, 76, 0.12);
+color: var(--detalle-acento);
+}
+
+.pagina-servicios-detalle .opcion-item__icono svg {
+width: 24px;
+height: 24px;
+}
+
+.pagina-servicios-detalle .opcion-item__texto {
+font-family: 'Manrope', sans-serif;
+font-size: 14.5px;
+font-weight: 600;
+color: var(--detalle-texto);
+line-height: 1.4;
+margin: 0;
+}
+
+.pagina-servicios-detalle .opcion-item__texto--titulo {
+font-size: 15.5px;
+margin-bottom: 8px;
+}
+
+.pagina-servicios-detalle .opcion-item__desc {
+font-family: 'Manrope', sans-serif;
+font-size: 13.5px;
+line-height: 1.55;
+color: var(--detalle-texto-suave);
+margin: 0;
+}
+
+/* PANEL DE CARACTERÍSTICAS / BENEFICIOS */
+
+.pagina-servicios-detalle .detalle__panel-caracteristicas {
+background-color: var(--detalle-panel-bg);
+border-radius: 20px;
+padding: 48px 32px;
+margin-bottom: 56px;
+}
+
+.pagina-servicios-detalle .panel-caracteristicas__titulo {
+text-align: center;
+font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+font-size: 24px;
+font-weight: 600;
+color: var(--detalle-texto);
+margin: 0 0 36px;
+}
+
+.pagina-servicios-detalle .detalle__caracteristicas {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 32px 40px;
+}
+
+/* ITEM DE CARACTERÍSTICA*/
+
+.pagina-servicios-detalle .caracteristica-item {
+display: flex;
+align-items: flex-start;
+gap: 14px;
+font-family: 'Manrope', sans-serif;
+}
+
+.pagina-servicios-detalle .caracteristica-item__icono {
+flex: 0 0 auto;
+width: 40px;
+height: 40px;
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 50%;
+background-color: #ffffff;
+color: var(--detalle-acento);
+border: 1px solid var(--detalle-borde);
+}
+
+.pagina-servicios-detalle .caracteristica-item__icono svg {
+width: 19px;
+height: 19px;
+}
+
+.pagina-servicios-detalle .caracteristica-item__texto {
+font-family: 'Manrope', sans-serif;
+font-size: 14.5px;
+font-weight: 600;
+line-height: 1.5;
+color: var(--detalle-texto);
+margin: 4px 0 0;
+}
+
+/* LISTA DE CRÉDITO PERSONAL */
+
+.pagina-servicios-detalle .detalle__lista {
+list-style: none;
+margin: 0 auto;
+padding: 0;
+max-width: 640px;
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 18px 32px;
+}
+
+/* ITEMS DE LA LISTA */
+
+.pagina-servicios-detalle .lista-item {
+display: flex;
+align-items: center;
+gap: 12px;
+font-family: 'Manrope', sans-serif;
+font-size: 15px;
+font-weight: 600;
+color: var(--detalle-texto);
+background-color: var(--detalle-tarjeta-bg);
+border: 1px solid var(--detalle-borde);
+border-radius: 12px;
+padding: 14px 16px;
+}
+
+.pagina-servicios-detalle .lista-item__check {
+flex: 0 0 auto;
+width: 26px;
+height: 26px;
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 50%;
+background-color: var(--detalle-acento);
+color: #ffffff;
+font-family: 'Manrope', sans-serif;
+font-size: 13px;
+font-weight: 700;
+}
+
+/* BOTÓN / CTA */
+
+.pagina-servicios-detalle .detalle__cta {
+text-align: center;
+margin-top: 8px;
+}
+
+.pagina-servicios-detalle .detalle__boton {
+display: inline-block;
+background-color: var(--detalle-acento);
+color: #ffffff;
+text-decoration: none;
+font-family: 'Manrope', sans-serif;
+font-weight: 600;
+font-size: 14.5px;
+padding: 14px 30px;
+border-radius: 999px;
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pagina-servicios-detalle .detalle__boton:hover {
+transform: translateY(-2px);
+box-shadow: 0 10px 22px rgba(134, 182, 76, 0.35);
+}
+
+/* COLORES / FONDOS INDEPENDIENTES POR SERVICIO */
+
+/* VIVIENDA */
+
+.pagina-servicios-detalle .detalle--vivienda {
+--detalle-bg: radial-gradient(
+ellipse at center,
+#063629 0%,
+#043326 35%,
+#033022 70%,
+#032F20 100%
+);
+--detalle-texto: #ffffff;
+--detalle-texto-suave: #d0d7d1;
+--detalle-panel-bg: #ffffff;
+}
+
+.pagina-servicios-detalle .detalle--vivienda .opcion-item__icono {
+background-color: rgba(255, 255, 255, 0.15);
+color: #ffffff;
+}
+
+.pagina-servicios-detalle .detalle--vivienda .panel-caracteristicas__titulo,
+.pagina-servicios-detalle .detalle--vivienda .caracteristica-item__texto {
+color: #14161a;
+}
+
+/* VEHÍCULOS */
+
+.pagina-servicios-detalle .detalle--vehiculos {
+--detalle-bg: #f7f8f4;
+--detalle-panel-bg: #e4ecd4;
+}
+
+/* CRÉDITO PERSONAL */
+
+.pagina-servicios-detalle .detalle--personal {
+--detalle-bg: radial-gradient(
+ellipse at center,
+#063629 0%,
+#043326 35%,
+#033022 70%,
+#032F20 100%
+);
+--detalle-texto: #ffffff;
+--detalle-texto-suave: #d0d7d1;
+--detalle-tarjeta-bg: #ffffff;
+--detalle-borde: #e6e8e3;
+}
+
+.pagina-servicios-detalle .detalle--personal .opcion-item__icono {
+background-color: rgba(255, 255, 255, 0.15);
+color: #ffffff;
+}
+
+.pagina-servicios-detalle .detalle--personal .lista-item {
+color: #14161a;
+}
+
+/* PYMES */
+
+.pagina-servicios-detalle .detalle--pymes {
+--detalle-bg: #f7f8f4;
+--detalle-panel-bg: #eef2e6;
+}
+
+/* SEPARACIÓN ENTRE SERVICIOS */
+
+.pagina-servicios-detalle .detalle + .detalle {
+border-top: 1px solid rgba(20, 22, 26, 0.06);
+}
+
+
+/*FOOTER COMPLETO*/
+
+.site-footer {
+  padding: 60px 0 30px;
+  background-color: #0B0B0B !important; /* Fondo negro exacto */
+  color: #FFFFFF;
+}
+
+/* Distribución exacta */
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  padding-bottom: 50px;
+}
+
+/* MARCA */
+.footer-brand {
+  max-width: 320px;
+}
+
+.footer-logo {
+  text-decoration: none;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+/* Forzar todo el texto del logo a blanco puro */
+.footer-logo .logo-text,
+.footer-logo .logo-accent,
+.footer-logo .logo-sub {
+  color: #FFFFFF !important;
+}
+
+.footer-logo .logo-text {
+  font-size: 1.2rem;
+  font-weight: 700;
+  display: block;
+}
+
+.footer-logo .logo-sub {
+  font-size: 0.85rem;
+  font-weight: 400;
+  display: block;
+}
+
+.footer-brand p {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: #B0B0B0;
+  margin: 0;
+}
+
+/* COLUMNAS DE NAVEGACIÓN Y CONTACTO */
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.6rem;
+  min-width: 140px;
+}
+
+.footer-column h4 {
+  margin-bottom: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #82C43C; 
+}
+
+.footer-column a,
+.footer-column span {
+  font-size: 0.85rem;
+  color: #B0B0B0;
+  transition: color 0.2s ease;
+  text-decoration: none;
+}
+
+.footer-column a:hover {
+  color: #FFFFFF;
+}
+
+/* BOTÓN CTA */
+.footer-action {
+  max-width: 240px;
+}
+
+.footer-action p {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #B0B0B0;
+  margin-bottom: 0.8rem;
+}
+
+.footer-action .btn-primary {
+  display: inline-block;
+  background-color: #82C43C !important;
+  color: #000000 !important;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.65rem 1.2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  border: none;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.footer-action .btn-primary:hover {
+  background-color: #72B032 !important;
+  transform: translateY(-1px);
+}
+
+/* PARTE INFERIOR */
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 25px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.75rem;
+  color: #666666;
+}
+
+.footer-legal {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.footer-legal a {
+  color: #666666;
+  text-decoration: none;
+}
+
+.footer-legal a:hover {
+  color: #FFFFFF;
+}
+
+/* RESPONSIVE */
+
+/* 900px: cambia a navegación de hamburguesa  */
+@media (max-width: 900px) {
+  .nav-desktop,
+  .header-cta {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+    margin-left: auto;
+  }
+
+  .site-header {
+    flex-direction: column;
+  }
+
+  .header-inner {
+    height: 68px;
+  }
+}
+
+/*  850px: footer pasa a wrap  */
+@media (max-width: 850px) {
+  .footer-main {
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+}
+
+/* 760px: grids a 2 columnas, menos padding  */
+@media (max-width: 760px) {
+  .pagina-servicios-detalle .detalle {
+    padding-top: 90px;
+    padding-bottom: 90px;
+  }
+
+  .pagina-servicios-detalle .detalle__encabezado {
+    margin-bottom: 55px;
+  }
+
+  .pagina-servicios-detalle .detalle__opciones {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 640px: logo más chico, características a 1 columna  */
+@media (max-width: 640px) {
+  .logo img {
+    width: 140px;
+    max-height: 50px;
+  }
+
+  .pagina-servicios-detalle .detalle__panel-caracteristicas {
+    padding: 36px 24px;
+  }
+
+  .pagina-servicios-detalle .detalle__caracteristicas {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 560px: lista de crédito personal a 1 columna */
+@media (max-width: 560px) {
+  .pagina-servicios-detalle .detalle__lista {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*  550px: footer apilado */
+@media (max-width: 550px) {
+  .footer-main {
+    flex-direction: column;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+}
+
+/* 480px: 1 columna en opciones, menos padding general*/
+@media (max-width: 480px) {
+  .pagina-servicios-detalle .detalle {
+    padding-top: 70px;
+    padding-bottom: 70px;
+  }
+
+  .pagina-servicios-detalle .detalle__opciones {
+    grid-template-columns: 1fr;
+  }
+
+  .pagina-servicios-detalle .detalle__panel-caracteristicas {
+    padding: 28px 18px;
+    border-radius: 14px;
+  }
+
+  .pagina-servicios-detalle .detalle__boton {
+    width: 100%;
+  }
+}
+
+/*380px: pantallas muy pequeñas */
+@media (max-width: 380px) {
+  .pagina-servicios-detalle .detalle {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .logo img {
+    width: 120px;
+    max-height: 44px;
+  }
+}
