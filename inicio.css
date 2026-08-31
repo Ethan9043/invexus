@@ -976,12 +976,38 @@ a {
   max-width: 330px;
 }
 
+.footer-logo {
+  /* anula lo heredado de .logo (header), que la corría -360px */
+  position: static;
+  left: 0;
+  padding: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
 .footer-logo .logo-text {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 700;
   color: var(--white);
+  line-height: 1.2;
+}
+
+.footer-logo .logo-text .logo-accent {
+  color: var(--green);
+}
+
+.footer-logo .logo-sub {
+  margin-top: 2px;
+  font-size: 0.85rem;
+  color: var(--gray-400);
+  font-weight: 500;
 }
 
 .footer-brand p {
-  margin-top: 1.3rem;
+  margin-top: 0.9rem;
 
   font-size: 0.85rem;
   line-height: 1.8;
@@ -1500,38 +1526,6 @@ background:
 .servicio-card:hover .servicio-card__enlace span {
   transform: translateX(3px);
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 /* ============================================================
