@@ -951,6 +951,313 @@ a {
 }
 
 
+/* =============================================
+   SECCIÓN DE CONTACTO
+   ============================================= */
+
+.contacto-seccion {
+  background-color: #0D0D0D;
+  padding: 100px 24px;
+  color: #ffffff;
+}
+
+/* ENCABEZADO */
+
+.contacto-encabezado {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 64px;
+}
+
+.contacto-eyebrow {
+  display: inline-block;
+  font-family: 'Manrope', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #86b64c;
+  margin-bottom: 14px;
+}
+
+.contacto-titulo {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(28px, 3.4vw, 42px);
+  font-weight: 500;
+  line-height: 1.2;
+  color: #ffffff;
+  margin: 0 0 14px;
+}
+
+.contacto-titulo em {
+  font-style: italic;
+  color: #86b64c;
+}
+
+.contacto-subtitulo {
+  font-family: 'Manrope', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #a0a8a1;
+  margin: 0;
+}
+
+/* GRID DE TARJETAS */
+
+.contacto-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto 64px;
+}
+
+/* TARJETA */
+
+.contacto-tarjeta {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background-color: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 16px;
+  padding: 24px 20px;
+  transition: border-color 0.25s ease, transform 0.2s ease;
+}
+
+.contacto-tarjeta:hover {
+  border-color: rgba(134, 182, 76, 0.4);
+  transform: translateY(-3px);
+}
+
+.contacto-tarjeta__icono {
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: rgba(134, 182, 76, 0.12);
+  color: #86b64c;
+}
+
+.contacto-tarjeta__icono svg {
+  width: 20px;
+  height: 20px;
+}
+
+.contacto-tarjeta__info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.contacto-tarjeta__titulo {
+  font-family: 'Manrope', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #86b64c;
+  margin: 0;
+}
+
+.contacto-tarjeta__dato {
+  font-family: 'Manrope', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  line-height: 1.4;
+}
+
+a.contacto-tarjeta__dato:hover {
+  color: #86b64c;
+}
+
+.contacto-tarjeta__nota {
+  font-family: 'Manrope', sans-serif;
+  font-size: 12.5px;
+  color: #666c67;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* REDES SOCIALES */
+
+.contacto-redes {
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+.contacto-redes__label {
+  font-family: 'Manrope', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #555c56;
+  margin: 0 0 20px;
+}
+
+.contacto-redes__lista {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.red-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 999px;
+  padding: 10px 18px 10px 12px;
+  color: #a0a8a1;
+  text-decoration: none;
+  font-family: 'Manrope', sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.red-social:hover {
+  background-color: rgba(134, 182, 76, 0.1);
+  border-color: rgba(134, 182, 76, 0.45);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.red-social__icono {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.06);
+  flex-shrink: 0;
+}
+
+.red-social__icono svg {
+  width: 16px;
+  height: 16px;
+}
+
+.red-social__nombre {
+  line-height: 1;
+}
+
+/* BLOQUE WHATSAPP */
+
+.contacto-whatsapp {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.contacto-whatsapp__contenido {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: linear-gradient(135deg, #0f2a0f 0%, #1a3a1a 50%, #0f2a0f 100%);
+  border: 1px solid rgba(134, 182, 76, 0.25);
+  border-radius: 20px;
+  padding: 36px 40px;
+}
+
+.contacto-whatsapp__texto {
+  flex: 1;
+}
+
+.contacto-whatsapp__titulo {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 8px;
+}
+
+.contacto-whatsapp__desc {
+  font-family: 'Manrope', sans-serif;
+  font-size: 14.5px;
+  color: #a0a8a1;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.contacto-whatsapp__boton {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #25D366;
+  color: #ffffff;
+  text-decoration: none;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;
+  font-size: 14.5px;
+  padding: 14px 26px;
+  border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contacto-whatsapp__boton:hover {
+  background-color: #1ebe5d;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(37, 211, 102, 0.35);
+}
+
+.contacto-whatsapp__boton-icono {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+/* RESPONSIVE CONTACTO */
+
+@media (max-width: 800px) {
+  .contacto-grid {
+    grid-template-columns: 1fr;
+    max-width: 440px;
+  }
+}
+
+@media (max-width: 640px) {
+  .contacto-seccion {
+    padding: 72px 24px;
+  }
+
+  .contacto-whatsapp__contenido {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 24px;
+  }
+
+  .contacto-whatsapp__boton {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .contacto-redes__lista {
+    gap: 8px;
+  }
+
+  .red-social {
+    padding: 8px 14px 8px 10px;
+    font-size: 13px;
+  }
+}
+
+
   /* FOOTER */
 
 
