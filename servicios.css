@@ -35,6 +35,13 @@ font-family: 'Manrope', sans-serif;
   width: 100%;
 }
 
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  height: 68px;
+}
+
 /* Logo */
 .logo {
   position: relative;
@@ -42,8 +49,9 @@ font-family: 'Manrope', sans-serif;
   align-items: center;
   flex-shrink: 0;
   text-decoration: none;
-  padding: 6px 0;
+  padding: 6px 10px;
   z-index: 1;
+  left: -360px;
 }
 
 .logo img {
@@ -58,8 +66,9 @@ font-family: 'Manrope', sans-serif;
 .nav-desktop {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.25rem;
   margin-left: auto;
+  margin-right: -350px;
 }
 
 /* Enlaces base */
@@ -67,7 +76,7 @@ font-family: 'Manrope', sans-serif;
   font-size: 0.88rem;
   font-weight: 500;
   color: #fafafa48; /* Texto blanco en estado normal */
-  padding: 0.5rem 1rem;
+  padding: 0.4rem 0.85rem;
   border-radius: 8px; /* Formato redondeado/píldora */
   transition: background-color 0.25s ease, color 0.25s ease, transform 0.15s ease;
   text-decoration: none;
@@ -179,6 +188,175 @@ margin: 0 auto;
 max-width: 760px;
 margin: 0 auto 70px;
 text-align: center;
+}
+
+/* HERO POR SERVICIO: texto + imagen lado a lado */
+
+.pagina-servicios-detalle .detalle__hero {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 48px;
+  align-items: center;
+  margin-bottom: 70px;
+}
+
+.pagina-servicios-detalle .detalle__hero .detalle__encabezado {
+  text-align: left;
+  max-width: none;
+  margin: 0;
+}
+
+.pagina-servicios-detalle .detalle__hero-visual {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  background: rgba(0, 0, 0, 0.04);
+  box-shadow: 0 18px 40px rgba(20, 22, 26, 0.12);
+}
+
+.pagina-servicios-detalle .detalle__hero-visual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 28% 20%, rgba(134, 182, 76, 0.28), transparent 60%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.pagina-servicios-detalle .detalle__hero-visual img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* En fondos oscuros (vivienda) el marco se aclara */
+.pagina-servicios-detalle .detalle--vivienda .detalle__hero-visual,
+.pagina-servicios-detalle .detalle--vivienda .detalle__hero-visual-item {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+/* VARIANTE: dos imágenes pequeñas en vez de una sola (crédito vehicular),
+   distribuidas de forma escalonada para que no se vean iguales */
+.pagina-servicios-detalle .detalle__hero-visual--dual {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: start;
+  gap: 20px;
+  aspect-ratio: auto;
+  background: none;
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.pagina-servicios-detalle .detalle__hero-visual--dual::before {
+  content: none;
+}
+
+.pagina-servicios-detalle .detalle__hero-visual-item {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  background: rgba(0, 0, 0, 0.04);
+  box-shadow: 0 14px 30px rgba(20, 22, 26, 0.12);
+}
+
+.pagina-servicios-detalle .detalle__hero-visual--dual .detalle__hero-visual-item:last-child {
+  margin-top: 44px;
+  aspect-ratio: 3 / 3.6;
+}
+
+.pagina-servicios-detalle .detalle__hero-visual-item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 20%, rgba(134, 182, 76, 0.28), transparent 60%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.pagina-servicios-detalle .detalle__hero-visual-item img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* VARIANTE GRÁFICA: panel decorativo sin fotografía (crédito vehicular) */
+.pagina-servicios-detalle .detalle__hero-visual--grafico {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(155deg, #eef4e2 0%, #dcead0 45%, #cfe4c3 100%);
+  border: 1px solid rgba(134, 182, 76, 0.25);
+}
+
+.pagina-servicios-detalle .detalle__hero-visual--grafico::before {
+  background: radial-gradient(circle at 75% 15%, rgba(134, 182, 76, 0.35), transparent 55%);
+}
+
+.hero-grafico__blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(2px);
+  z-index: 0;
+}
+
+.hero-grafico__blob--1 {
+  width: 150px;
+  height: 150px;
+  top: -40px;
+  right: -30px;
+  background: rgba(134, 182, 76, 0.35);
+}
+
+.hero-grafico__blob--2 {
+  width: 90px;
+  height: 90px;
+  bottom: -20px;
+  left: -20px;
+  background: rgba(6, 54, 41, 0.12);
+}
+
+.hero-grafico__anillo {
+  position: absolute;
+  width: 210px;
+  height: 210px;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(6, 54, 41, 0.25);
+  z-index: 1;
+}
+
+.hero-grafico__icono {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #ffffff;
+  z-index: 2;
+  filter: drop-shadow(0 10px 18px rgba(6, 54, 41, 0.18));
+}
+
+.hero-grafico__chip {
+  position: absolute;
+  bottom: 22px;
+  right: 22px;
+  z-index: 2;
+  background-color: #ffffff;
+  color: #063629;
+  font-family: 'Manrope', sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  padding: 8px 14px;
+  border-radius: 999px;
+  box-shadow: 0 10px 20px rgba(20, 22, 26, 0.14);
 }
 
 .pagina-servicios-detalle .detalle__eyebrow {
@@ -447,6 +625,7 @@ color: #14161a;
 
 /* CRÉDITO PERSONAL */
 
+
 .pagina-servicios-detalle .detalle--personal {
 --detalle-bg: radial-gradient(
 ellipse at center,
@@ -470,11 +649,97 @@ color: #ffffff;
 color: #14161a;
 }
 
-/* PYMES */
+/* PYMES: fondo general blanco con un leve degradado, y tarjetas claras
+   con acentos de color en vez del fondo negro anterior */
 
 .pagina-servicios-detalle .detalle--pymes {
---detalle-bg: #f7f8f4;
---detalle-panel-bg: #eef2e6;
+--detalle-bg: #ffffff;
+--detalle-panel-bg: transparent;
+}
+
+.pagina-servicios-detalle .detalle--pymes .detalle__opciones,
+.pagina-servicios-detalle .detalle--pymes .detalle__caracteristicas {
+  position: relative;
+}
+
+.pagina-servicios-detalle .detalle--pymes .detalle__panel-caracteristicas {
+  position: relative;
+  background: radial-gradient(circle at 15% 10%, rgba(134, 182, 76, 0.12), transparent 55%),
+              radial-gradient(circle at 85% 90%, rgba(134, 182, 76, 0.1), transparent 55%);
+  border-radius: 24px;
+  padding: 40px 28px;
+}
+
+.pagina-servicios-detalle .detalle--pymes .detalle__opciones--pymes {
+  background: radial-gradient(circle at 85% 0%, rgba(134, 182, 76, 0.1), transparent 55%),
+              radial-gradient(circle at 10% 100%, rgba(134, 182, 76, 0.1), transparent 55%);
+  border-radius: 24px;
+  padding: 40px 24px;
+}
+
+.pagina-servicios-detalle .detalle--pymes .opcion-item {
+  position: relative;
+  background: linear-gradient(160deg, #f3f8ec 0%, #e6f0da 55%, #dbeacb 100%);
+  border: 1px solid rgba(134, 182, 76, 0.22);
+  border-radius: 16px;
+  padding: 26px 18px 22px;
+  box-shadow: 0 10px 26px rgba(20, 22, 26, 0.07);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pagina-servicios-detalle .detalle--pymes .opcion-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #86b64c, #4f8a2b);
+}
+
+.pagina-servicios-detalle .detalle--pymes .opcion-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 34px rgba(20, 22, 26, 0.12);
+}
+
+.pagina-servicios-detalle .detalle--pymes .opcion-item__icono {
+  background: radial-gradient(circle at 30% 25%, rgba(134, 182, 76, 0.28), rgba(134, 182, 76, 0.12));
+  color: #4f8a2b;
+}
+
+.pagina-servicios-detalle .detalle--pymes .opcion-item__texto,
+.pagina-servicios-detalle .detalle--pymes .opcion-item__texto--titulo {
+  color: #14161a;
+}
+
+.pagina-servicios-detalle .detalle--pymes .opcion-item__desc {
+  color: #5b6169;
+}
+
+.pagina-servicios-detalle .detalle--pymes .caracteristica-item {
+  background: linear-gradient(160deg, #f3f8ec 0%, #e6f0da 100%);
+  border: 1px solid rgba(134, 182, 76, 0.22);
+  border-left: 3px solid #86b64c;
+  border-radius: 14px;
+  padding: 16px 18px;
+  box-shadow: 0 8px 20px rgba(20, 22, 26, 0.06);
+}
+
+.pagina-servicios-detalle .detalle--pymes .caracteristica-item__icono {
+  background-color: rgba(134, 182, 76, 0.14);
+  border-color: rgba(134, 182, 76, 0.3);
+  color: #4f8a2b;
+}
+
+.pagina-servicios-detalle .detalle--pymes .caracteristica-item__texto {
+  color: #14161a;
+}
+
+.pagina-servicios-detalle .detalle--pymes .detalle__panel-caracteristicas {
+  background-color: transparent;
+  padding-left: 0;
+  padding-right: 0;
 }
 
 /* SEPARACIÓN ENTRE SERVICIOS */
@@ -668,6 +933,26 @@ border-top: 1px solid rgba(20, 22, 26, 0.06);
   .pagina-servicios-detalle .detalle__opciones {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .pagina-servicios-detalle .detalle__hero {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-bottom: 48px;
+  }
+
+  .pagina-servicios-detalle .detalle__hero .detalle__encabezado {
+    text-align: center;
+    margin-bottom: 0;
+  }
+
+  .pagina-servicios-detalle .detalle__hero-visual {
+    aspect-ratio: 16 / 10;
+  }
+
+  .pagina-servicios-detalle .detalle__hero-visual--dual .detalle__hero-visual-item:last-child {
+    margin-top: 0;
+    aspect-ratio: 3 / 4;
+  }
 }
 
 /* 640px: logo más chico, características a 1 columna  */
@@ -724,6 +1009,14 @@ border-top: 1px solid rgba(20, 22, 26, 0.06);
 
   .pagina-servicios-detalle .detalle__boton {
     width: 100%;
+  }
+
+  .pagina-servicios-detalle .detalle__hero-visual--dual {
+    grid-template-columns: 1fr;
+  }
+
+  .pagina-servicios-detalle .detalle__hero-visual-item {
+    aspect-ratio: 16 / 10;
   }
 }
 
