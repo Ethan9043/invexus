@@ -1483,14 +1483,7 @@ a.contacto-tarjeta__dato:hover {
 }
 
 .about-visual--bg {
-background:
-  radial-gradient(
-    ellipse at center,
-    #063629 0%,
-    #043326 35%,
-    #033022 70%,
-    #032F20 100%
-  );
+  background: #ffffff;
 }
 
 .about-visual-inner {
