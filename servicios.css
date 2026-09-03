@@ -772,27 +772,31 @@ border-top: 1px solid rgba(20, 22, 26, 0.06);
 }
 
 .footer-logo {
+  position: static;
   text-decoration: none;
-  display: block;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
   margin-bottom: 1rem;
 }
 
-/* Forzar todo el texto del logo a blanco puro */
-.footer-logo .logo-text,
-.footer-logo .logo-accent,
-.footer-logo .logo-sub {
-  color: #FFFFFF !important;
-}
-
 .footer-logo .logo-text {
-  font-size: 1.2rem;
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  font-size: 1.4rem;
   font-weight: 700;
-  display: block;
+  color: #FFFFFF;
+  line-height: 1.2;
+}
+
+.footer-logo .logo-text .logo-accent {
+  color: #82C43C;
 }
 
 .footer-logo .logo-sub {
+  margin-top: 2px;
   font-size: 0.85rem;
-  font-weight: 400;
+  font-weight: 500;
+  color: #B0B0B0;
   display: block;
 }
 
@@ -897,9 +901,14 @@ border-top: 1px solid rgba(20, 22, 26, 0.06);
     display: none;
   }
 
+  .logo {
+    left: 0;
+  }
+
   .nav-toggle {
     display: inline-flex;
     margin-left: auto;
+    margin-right: 16px;
   }
 
   .site-header {
@@ -957,6 +966,10 @@ border-top: 1px solid rgba(20, 22, 26, 0.06);
 
 /* 640px: logo más chico, características a 1 columna  */
 @media (max-width: 640px) {
+  .container {
+    padding: 0 18px;
+  }
+
   .logo img {
     width: 140px;
     max-height: 50px;
